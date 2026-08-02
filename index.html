@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--- section 1-->
+    <i><h1 style="text-align: center;" > Mon portfolio</h1></i>
+    <nav>
+    <div class="contact">
+        <button type="button" onclick="document.getElementById('numero').style.display='block'">
+            Téléphone
+        </button>
+        <p id="numero" style="display:none;">+261 38 25 037 31</p>
+    </div>
+    <nav>
+    <div class="Email">
+        <button type="button" onclick="document.getElementById('email').style.display='block'">
+            Email
+        </button>
+        <p id="email" style="display:none;">raharimananalyndamurielle@gmail.com</p>
+    </div>
+    <nav>
+    <div class="linkedin">
+        <button type="button" onclick="document.getElementById('linkedin').style.display='block'">
+            LinkedIn
+        </button>
+        <p id="linkedin" style="display:none;">Murielle RAHARIMANANA</p>
+    </div>
+</nav>
+</nav>
+</nav>
+    <style>
+        h1 ,h4 {
+            color: rgb(58, 2, 2);;
+            font-family: italic;
+            margin-top: 5px;
+        }
+           h2 {
+            color: black;
+            font-family: italic;
+            margin-top: 5px;
+              }
+           nav {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin-bottom: 20px;
+               }
+    </style>
+
+<!--- section 2-->
+<div class="section2-wrapper">
+    <div class="section2-text">
+        <h2 style="text-align:left;">Qui suis-je?</h2>
+        <b><i><h4>« Suis tes rêves, ils connaissent le chemin. »</h4></i></b>
+        <p>Étudiante en année préparatoire chez Passerelles Numériques Madagascar, je suis passionnée par la cybersécurité et le design.
+            Curieuse, créative et fidèle à mes engagements, j'aime relever de nouveaux défis et apprendre en continu. 
+            <br>
+            Mon objectif est de combiner la protection des systèmes informatiques avec la créativité visuelle afin de concevoir des solutions utiles et innovantes. Aujourd'hui, je recherche un stage d'observation pour enrichir mon expérience et poursuivre cette ambition.
+        </p>
+    </div>
+    <div class="section2-photo">
+        <img src="BACK.G.png" alt="Photo de profil">
+    </div>
+</div>
+<style>
+    .section2-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.section2-text {
+    flex: 1 1 400px;
+    max-width: 500px;
+}
+
+.section2-photo {
+    flex: 0 0 auto;
+}
+
+.section2-photo img {
+    width: 280px;
+    height: auto;
+    max-height: 380px;
+    object-fit: contain;
+    border-radius: 12px;
+    border: 4px solid #f2f2f2;
+}
+</style>
+
+
+<!--- section 3-->
+<div class="section-wrapper">
+    <h2>Mon parcours académique</h2>
+    <p>Chaque étape a contribué à construire les bases sur lesquelles je continue d'apprendre, de progresser et d'évoluer.</p>
+    <P>Voici quelques-uns de mes travails</P>
+    <nav>
+        <div class="certificat-frantastique">
+            <button type="button" onclick="document.getElementById('frantastique').style.display='block'">Frantastique</button>
+            <p id="frantastique" style="display:none;"><img src="frantastique.png" alt="frantastique" width="200" height="200"></p>
+        </div>
+
+        <div class="certificat-perfume">
+            <button type="button" onclick="document.getElementById('perfume').style.display='block'">Perfume</button>
+            <p id="perfume" style="display:none;"><img src="perfume.png" alt="perfume" width="200" height="200"></p>
+        </div>
+
+        <div class="certificat-artoratoire">
+            <button type="button" onclick="document.getElementById('oratoire').style.display='block'">Artoratoire</button>
+            <p id="oratoire" style="display:none;"><img src="artoratoire.jpg" alt="art oratoire" width="200" height="200"></p>
+        </div>
+
+        <div class="Diplome">
+            <button type="button" onclick="document.getElementById('diplome').style.display='block'">Diplôme</button>
+            <p id="diplome" style="display:none;"><img src="diplome.jpg" alt="diplome" width="200" height="200"></p>
+        </div>
+    </nav>
+</div>
+<!--- section 4-->
+<div class="section-wrapper">
+    <h2>Mon parcours d'apprentissage</h2>
+    <b><i><h4>« Ne limite pas tes défis. Défie tes limites.»</h4></i></b>
+    <p>Entre écrans et créativité, mon parcours à Passerelles Numériques Madagascar m'a permis d'explorer différents outils et de développer de nouvelles compétences.
+        <br>
+        Portée par ma curiosité, je continue d'apprendre et d'élargir mes connaissances pour me rapprocher de mes ambitions.</p>
+
+    <nav>
+        <div class="figma">
+            <button type="button" onclick="window.open('https://figma.com/design/TywLtAT67EwNvEuVYx7Lzj/Sans-titre?node-id=1-4&t=E9iiENsdFyuJpNnT-0', '_blank')">Figma</button>
+        </div>
+
+        <div class="Algorithmique">
+            <button type="button" onclick="document.getElementById('algo1').style.display='block'">Algorithmique</button>
+            <p id="algo1" style="display:none;"><img src="ALGO.jpg" alt="ALGO" width="200" height="200"></p>
+        </div>
+
+        <div class="Algorithmique2">
+            <button type="button" onclick="document.getElementById('algo2').style.display='block'">Algorithmique</button>
+            <p id="algo2" style="display:none;"><img src="ALGO1.jpg" alt="ALGO1" width="200" height="200"></p>
+        </div>
+    </nav>
+</div>
+<!--- section 5-->
+<div class="section-wrapper">
+    <h2>Apprendre par l'expérience</h2>
+    <p>
+        <b>Créativité, sens du relationnel et gestion de la clientèle </b>grâce à une expérience dans la coiffure et le tressage.
+        <br>
+        <b>Accueil, conseil et vente </b>de produits artisanaux lors d'événements et de foires.
+        <br>
+        <b>Encadrement et accompagnement des jeunes</b> lors d'activités, de camps et d'événements, en développant le sens des responsabilités, le leadership et le travail d'équipe.
+        <br>
+        Au-delà de la formation, chaque expérience m'a permis de développer des qualités humaines, un sens des responsabilités et une meilleure compréhension du travail en équipe.
+    </p>
+</div>
+<!--- footer-->
+<footer>
+    <div class="section-wrapper footer-contact">
+        <h2>Contactez-moi</h2>
+        <p>Je suis ouverte à de nouvelles opportunités et collaborations. N'hésitez pas à me contacter pour discuter de projets, d'idées ou simplement pour échanger.</p>
+        <nav>
+            <div class="contact">
+                <button type="button" onclick="document.getElementById('numero-footer').style.display='block'">
+                    Téléphone
+                </button>
+                <p id="numero-footer" style="display:none;">+261 38 25 037 31</p>
+            </div>
+            <div class="Email">
+                <button type="button" onclick="document.getElementById('email-footer').style.display='block'">
+                    Email
+                </button>
+                <p id="email-footer" style="display:none;">raharimananalyndamurielle@gmail.com</p>
+            </div>
+            <div class="linkedin">
+                <button type="button" onclick="document.getElementById('linkedin-footer').style.display='block'">
+                    LinkedIn
+                </button>
+                <p id="linkedin-footer" style="display:none;">Murielle RAHARIMANANA</p>
+            </div>
+        </nav>
+        <hr>
+        <b><i><h4 style="text-align: center;">« Chaque étape franchie n'est qu'un tremplin vers de nouveaux horizons. »</h4></i></b>
+    </div>
+</footer>
+</body>
+</html>
